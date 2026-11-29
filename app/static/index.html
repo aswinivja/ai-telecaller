@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marico AI Telecaller</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2430; --muted:#667085; --line:#e4e7ec; --accent:#0b6bcb; --ok:#127a3f; --warn:#b54708; --bad:#b42318; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:12px 20px; background:#0f2a4a; color:#fff; display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:17px; margin:0; font-weight:600; }
+  header .sub { opacity:.75; font-size:12px; }
+  main { display:grid; grid-template-columns: 300px 1fr 360px; gap:14px; padding:14px; height:calc(100vh - 56px); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px; overflow:auto; }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin:0 0 8px; }
+  select, input, button { font:inherit; }
+  select, input[type=text] { width:100%; padding:8px; border:1px solid var(--line); border-radius:8px; }
+  button { padding:8px 12px; border-radius:8px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  button.danger { background:var(--bad); color:#fff; border-color:var(--bad); }
+  button:disabled { opacity:.45; cursor:not-allowed; }
+  .row { display:flex; gap:8px; align-items:center; margin:8px 0; }
+  .pill { display:inline-block; padding:1px 8px; border-radius:99px; font-size:12px; background:#eef4ff; color:var(--accent); }
+  .pill.bad { background:#fef3f2; color:var(--bad); } .pill.ok { background:#ecfdf3; color:var(--ok); }
+  #retailerInfo { font-size:13px; color:var(--muted); }
+  #convo { display:flex; flex-direction:column; }
+  #log { flex:1; overflow:auto; padding:4px; }
+  .msg { max-width:80%; margin:6px 0; padding:8px 12px; border-radius:12px; white-space:pre-wrap; }
+  .agent { background:#eef4ff; align-self:flex-start; }
+  .retailer { background:#f2f4f7; align-self:flex-end; margin-left:auto; }
+  .sys { font-size:12px; color:var(--muted); text-align:center; margin:4px auto; }
+  .tool { font:12px ui-monospace,Menlo,monospace; color:#475467; background:#f9fafb; border-left:3px solid var(--line); padding:4px 8px; margin:2px 0; }
+  .tool.err { border-left-color:var(--warn); }
+  #mic { width:56px; height:56px; border-radius:50%; font-size:22px; }
+  #mic.listening { background:var(--bad); color:#fff; border-color:var(--bad); animation:pulse 1s infinite; }
+  @keyframes pulse { 50% { box-shadow:0 0 0 8px rgba(180,35,24,.15); } }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; padding:4px; border-bottom:1px solid var(--line); }
+  td.num, th.num { text-align:right; }
+  pre { font-size:11px; background:#0f172a; color:#e2e8f0; padding:8px; border-radius:8px; overflow:auto; }
+  .muted { color:var(--muted); font-size:12px; }
+  @media (max-width: 1000px) { main { grid-template-columns:1fr; height:auto; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Marico AI Telecaller</h1>
+  <span class="sub">Prototype: outbound General Trade ordering agent (synthetic data)</span>
+  <span id="health" class="pill"></span>
+</header>
+<main>
+  <section class="card">
+    <h2>1. Today's call list</h2>
+    <select id="retailer" size="14"></select>
+    <div id="retailerInfo"></div>
+    <div class="row">
+      <label class="muted">Language override</label>
+      <select id="langOverride" style="width:auto">
+        <option value="">(preferred)</option><option>Hindi</option><option>English</option><option>Tamil</option>
+        <option>Telugu</option><option>Kannada</option><option>Malayalam</option><option>Marathi</option>
+        <option>Gujarati</option><option>Bengali</option>
+      </select>
+    </div>
+    <div class="row">
+      <button id="callBtn" class="primary">📞 Call retailer</button>
+      <button id="hangBtn" class="danger" disabled>Hang up</button>
+    </div>
+    <label class="row muted"><input type="checkbox" id="handsFree" checked> Hands-free (listen after agent speaks)</label>
+    <label class="row muted"><input type="checkbox" id="speak" checked> Speak agent replies</label>
+    <p class="muted">Chrome only (Web Speech API). Allow microphone access. You play the retailer.</p>
+  </section>
+
+  <section class="card" id="convo">
+    <h2>2. Conversation <span id="lang" class="pill"></span> <span id="status" class="pill"></span></h2>
+    <div id="log"></div>
+    <div class="row">
+      <button id="mic" title="Talk">🎤</button>
+      <input type="text" id="text" placeholder="Or type what the retailer says, then Enter">
+      <button id="send">Send</button>
+    </div>
+    <div id="interim" class="muted"></div>
+  </section>
+
+  <section class="card">
+    <h2>3. Live order</h2>
+    <table><thead><tr><th>Product</th><th class="num">Qty</th><th class="num">₹</th></tr></thead><tbody id="lines"></tbody>
+      <tfoot><tr><th>Total (billing price)</th><th></th><th class="num" id="total">0</th></tr></tfoot></table>
+    <p class="muted" id="readback"></p>
+    <h2 style="margin-top:14px">Events</h2>
+    <div id="events" class="muted">None</div>
+    <h2 style="margin-top:14px">Structured order (to distributor OMS)</h2>
+    <pre id="order">Not confirmed yet</pre>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

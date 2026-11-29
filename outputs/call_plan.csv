@@ -1,0 +1,101 @@
+retailer_id,name,language,distributor_id,call_today,channel,festival,priority_score,calling_window,reason,lead_skus
+R080,Krishna Provision Store,Assamese,D008,True,human_rep: Guwahati tele-sales team (Assamese),Christmas,11.784,15:00-17:00,16 days since last order vs 5-day cycle; Christmas in 27 days (call from 50% of cycle),Parachute Coconut Oil 500 ml x10; Parachute Advansed Jasmine 200 ml x14
+R011,Ganesh Traders,Tamil,D002,True,ai_agent,Christmas,8.494,17:00-19:00,11 days since last order vs 5-day cycle; 20% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),Parachute Coconut Oil 1 litre x20; Parachute Advansed Jasmine 200 ml x11
+R062,Ganesh Provision Store,Hindi,D007,True,ai_agent,,7.13,17:00-19:00,10 days since last order vs 6-day cycle; 10% of usual SKUs out of stock,Saffola Oats 1 kg x10; Nihar Naturals Coconut Oil 500 ml x11
+R069,City Kirana Store,Marathi,D007,True,ai_agent,Christmas,6.657,10:00-12:00,9 days since last order vs 4-day cycle; 10% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),Saffola Gold 5 litre x8; Nihar Naturals Coconut Oil 500 ml x11
+R074,Ganesh Provision Store,Telugu,D008,True,ai_agent,,6.369,17:00-19:00,14 days since last order vs 7-day cycle,Parachute Coconut Oil 1 litre x19; Saffola Oats 1 kg x16
+R014,Kumar Stores,Telugu,D002,True,ai_agent,,5.525,12:00-14:00,9 days since last order vs 7-day cycle; 10% of usual SKUs out of stock,Saffola Gold 5 litre x10; Saffola Oats 1 kg x11
+R048,Kumar Traders,Marathi,D005,True,ai_agent,Christmas,4.875,12:00-14:00,11 days since last order vs 7-day cycle; 30% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),Nihar Naturals Coconut Oil 500 ml x17; Saffola Oats 500 g x8
+R033,Modern General Store,Telugu,D004,True,ai_agent,,4.743,12:00-14:00,7 days since last order vs 4-day cycle; 20% of usual SKUs out of stock,Set Wet Deodorant 150 ml x9; Livon Serum 100 ml x12
+R043,Sai Kirana Store,Hindi,D005,True,ai_agent,,4.219,12:00-14:00,8 days since last order vs 5-day cycle; 30% of usual SKUs out of stock,Parachute Coconut Oil 1 litre x13; Livon Serum 50 ml x19
+R032,New Bharat Traders,Tamil,D004,True,ai_agent,Christmas,3.993,17:00-19:00,10 days since last order vs 9-day cycle; Christmas in 27 days (call from 50% of cycle),Nihar Naturals Coconut Oil 500 ml x15; Parachute Advansed Jasmine 200 ml x24
+R027,Gupta Stores,Hindi,D003,True,ai_agent,Christmas,3.988,10:00-12:00,14 days since last order vs 11-day cycle; Christmas in 27 days (call from 50% of cycle),Saffola Gold 5 litre x15; Parachute Coconut Oil 1 litre x18
+R057,Royal General Store,Bengali,D006,True,ai_agent,Christmas,3.723,12:00-14:00,18 days since last order vs 12-day cycle; 10% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),Saffola Honey 500 g x6; Parachute Hair Cream 100 g x13
+R031,Mohammed Kirana Store,Tamil,D004,True,ai_agent,Christmas,3.672,12:00-14:00,12 days since last order vs 9-day cycle; 30% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),Saffola Gold 5 litre x11; Parachute Hair Cream 100 g x17
+R042,Balaji Provisions,Hindi,D005,True,ai_agent,,3.471,17:00-19:00,12 days since last order vs 9-day cycle; 20% of usual SKUs out of stock,Parachute Coconut Oil 500 ml x25; Nihar Naturals Coconut Oil 500 ml x13
+R055,Mahalaxmi Mart,Kannada,D006,True,ai_agent,Christmas,3.129,17:00-19:00,11 days since last order vs 11-day cycle; Christmas in 27 days (call from 50% of cycle),Parachute Coconut Oil 1 litre x19; Saffola Active 1 litre x21
+R036,National Stores,Malayalam,D004,True,ai_agent,Christmas,2.907,12:00-14:00,8 days since last order vs 10-day cycle; 20% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),Saffola Gold 5 litre x18; Parachute Hair Cream 100 g x14
+R084,A1 Kirana Store,Hindi,D009,True,ai_agent,,2.75,17:00-19:00,20 days since last order vs 15-day cycle,Saffola Gold 5 litre x5; Parachute Coconut Oil 500 ml x10
+R038,Friends Kirana Store,Odia,D004,True,human_rep: Bhubaneswar tele-sales team (Odia),,2.745,12:00-14:00,9 days since last order vs 11-day cycle; 20% of usual SKUs out of stock,Saffola Oats 1 kg x9; Nihar Naturals Coconut Oil 500 ml x14
+R039,Anand Stores,Hindi,D004,True,ai_agent,,2.72,12:00-14:00,11 days since last order vs 11-day cycle,Saffola Oats 1 kg x10; Saffola Peanut Butter 340 g x12
+R092,Anand Traders,Tamil,D010,True,ai_agent,Christmas,2.502,17:00-19:00,13 days since last order vs 12-day cycle; Christmas in 27 days (call from 50% of cycle),Saffola Oats 1 kg x6; Parachute Hair Cream 100 g x12
+R050,Gupta Traders,Tamil,D005,True,ai_agent,Christmas,2.369,17:00-19:00,19 days since last order vs 15-day cycle; 10% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),Set Wet Hair Gel 250 g x14; Saffola Oats 500 g x8
+R091,Friends Traders,Tamil,D010,True,ai_agent,Christmas,2.309,10:00-12:00,12 days since last order vs 13-day cycle; Christmas in 27 days (call from 50% of cycle),Parachute Coconut Oil 500 ml x10; Parachute Coconut Oil 1 litre x9
+R030,Krishna Super Store,Tamil,D003,True,ai_agent,Christmas,2.285,17:00-19:00,10 days since last order vs 11-day cycle; Christmas in 27 days (call from 50% of cycle),Saffola Gold 1 litre x13; Saffola Honey 500 g x14
+R066,Mahalaxmi Provision Store,Gujarati,D007,True,ai_agent,,2.224,12:00-14:00,14 days since last order vs 16-day cycle; 10% of usual SKUs out of stock,Parachute Coconut Oil 1 litre x9; Saffola Gold 1 litre x11
+R004,Anand Traders,Hindi,D001,True,ai_agent,,2.149,15:00-17:00,12 days since last order vs 13-day cycle,Parachute Coconut Oil 1 litre x6; Livon Serum 50 ml x13
+R029,A1 Mart,Marathi,D003,True,ai_agent,Christmas,2.11,17:00-19:00,12 days since last order vs 11-day cycle; Christmas in 27 days (call from 50% of cycle),Parachute Coconut Oil 1 litre x10; Saffola Oats 1 kg x5
+R065,Balaji Daily Needs,Gujarati,D007,True,ai_agent,,2.098,15:00-17:00,9 days since last order vs 11-day cycle; 10% of usual SKUs out of stock,Parachute Coconut Oil 500 ml x7; Saffola Peanut Butter 340 g x5
+R064,Mahalaxmi Agency,Hindi,D007,True,ai_agent,,1.998,10:00-12:00,14 days since last order vs 15-day cycle; 10% of usual SKUs out of stock,Nihar Naturals Coconut Oil 500 ml x9; Parachute Coconut Oil 1 litre x8
+R034,Mahalaxmi Mart,Telugu,D004,True,ai_agent,,1.9,12:00-14:00,13 days since last order vs 13-day cycle; 30% of usual SKUs out of stock,Saffola Peanut Butter 340 g x6; Parachute Coconut Oil 500 ml x7
+R100,Sri Lakshmi Stores,Assamese,D010,True,human_rep: Guwahati tele-sales team (Assamese),Christmas,1.763,17:00-19:00,9 days since last order vs 11-day cycle; Christmas in 27 days (call from 50% of cycle),Saffola Gold 5 litre x7; Saffola Peanut Butter 340 g x8
+R028,A1 Stores,Marathi,D003,True,ai_agent,Christmas,1.759,15:00-17:00,14 days since last order vs 16-day cycle; Christmas in 27 days (call from 50% of cycle),Parachute Coconut Oil 1 litre x6; Set Wet Deodorant 150 ml x8
+R047,Royal General Store,Hindi,D005,True,ai_agent,Christmas,1.672,15:00-17:00,13 days since last order vs 18-day cycle; 30% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),Parachute Coconut Oil 500 ml x13; Saffola Active 1 litre x9
+R009,Om Daily Needs,Marathi,D001,True,ai_agent,Christmas,1.575,17:00-19:00,10 days since last order vs 17-day cycle; Christmas in 27 days (call from 50% of cycle),Saffola Gold 5 litre x7; Saffola Peanut Butter 340 g x6
+R096,Krishna Super Store,Malayalam,D010,True,ai_agent,Christmas,1.572,17:00-19:00,9 days since last order vs 13-day cycle; Christmas in 27 days (call from 50% of cycle),Saffola Gold 1 litre x7; Saffola Oats 1 kg x7
+R097,Sharma Kirana Store,Bengali,D010,True,ai_agent,Christmas,1.528,17:00-19:00,7 days since last order vs 12-day cycle; Christmas in 27 days (call from 50% of cycle),Parachute Coconut Oil 1 litre x9; Saffola Gold 5 litre x5
+R017,Ganesh Mart,Bengali,D002,True,ai_agent,Christmas,1.519,15:00-17:00,9 days since last order vs 12-day cycle; Christmas in 27 days (call from 50% of cycle),Nihar Naturals Coconut Oil 500 ml x11; Saffola Peanut Butter 340 g x6
+R008,Patel General Store,Marathi,D001,True,ai_agent,Christmas,1.487,17:00-19:00,8 days since last order vs 11-day cycle; 10% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),Set Wet Deodorant 150 ml x8; Saffola Gold 5 litre x3
+R075,Krishna General Store,Kannada,D008,True,ai_agent,Christmas,1.46,15:00-17:00,10 days since last order vs 14-day cycle; Christmas in 27 days (call from 50% of cycle),Parachute Coconut Oil 1 litre x8; Parachute Coconut Oil 200 ml x14
+R087,Mahalaxmi Kirana Store,Hindi,D009,True,ai_agent,Christmas,1.398,15:00-17:00,11 days since last order vs 17-day cycle; 10% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),Parachute Coconut Oil 1 litre x13; Parachute Coconut Oil 500 ml x8
+R067,Anand Stores,Hindi,D007,True,ai_agent,Christmas,1.377,15:00-17:00,9 days since last order vs 13-day cycle; Christmas in 27 days (call from 50% of cycle),Saffola Gold 5 litre x8; Nihar Naturals Coconut Oil 500 ml x11
+R035,Om Traders,Kannada,D004,True,ai_agent,Christmas,1.344,17:00-19:00,11 days since last order vs 17-day cycle; 20% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),Saffola Gold 5 litre x13; Nihar Naturals Coconut Oil 500 ml x12
+R040,Anand Provisions,Assamese,D004,True,human_rep: Guwahati tele-sales team (Assamese),Christmas,1.233,17:00-19:00,8 days since last order vs 15-day cycle; 20% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),Saffola Active 1 litre x14; Saffola Oats 500 g x9
+R095,Balaji Traders,Kannada,D010,True,ai_agent,Christmas,1.177,12:00-14:00,9 days since last order vs 17-day cycle; Christmas in 27 days (call from 50% of cycle),Saffola Peanut Butter 340 g x12; Parachute Coconut Oil 1 litre x4
+R060,Patel Daily Needs,Assamese,D006,True,human_rep: Guwahati tele-sales team (Assamese),Christmas,1.132,17:00-19:00,7 days since last order vs 12-day cycle; 10% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),Parachute Coconut Oil 1 litre x12; Parachute Coconut Oil 200 ml x14
+R051,Sai Agency,Tamil,D006,True,ai_agent,Christmas,1.01,17:00-19:00,17 days since last order vs 27-day cycle; Christmas in 27 days (call from 50% of cycle),Saffola Gold 5 litre x6; Parachute Coconut Oil 1 litre x7
+R072,Friends Super Store,Tamil,D008,True,ai_agent,Christmas,1.003,17:00-19:00,17 days since last order vs 26-day cycle; 10% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),Saffola Gold 5 litre x7; Saffola Oats 500 g x6
+R037,Gupta General Store,Bengali,D004,True,ai_agent,Christmas,0.845,17:00-19:00,17 days since last order vs 28-day cycle; 20% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),Saffola Gold 1 litre x8; Saffola Honey 500 g x7
+R083,Patel General Store,Hindi,D009,False,ai_agent,,2.072,17:00-19:00,9 days since last order vs 12-day cycle,
+R094,Mohammed Provision Store,Telugu,D010,False,ai_agent,,1.858,17:00-19:00,14 days since last order vs 18-day cycle,
+R005,Mahalaxmi Daily Needs,Gujarati,D001,False,ai_agent,,1.748,17:00-19:00,10 days since last order vs 13-day cycle,
+R078,A1 General Store,Odia,D008,False,human_rep: Bhubaneswar tele-sales team (Odia),,1.733,10:00-12:00,10 days since last order vs 13-day cycle,
+R013,Anand Daily Needs,Telugu,D002,False,ai_agent,,1.697,15:00-17:00,11 days since last order vs 15-day cycle; 30% of usual SKUs out of stock,
+R019,Om General Store,Hindi,D002,False,ai_agent,,1.644,17:00-19:00,9 days since last order vs 12-day cycle; 20% of usual SKUs out of stock,
+R024,Balaji Mart,Hindi,D003,False,ai_agent,,1.588,12:00-14:00,8 days since last order vs 13-day cycle,
+R061,Krishna Daily Needs,Hindi,D007,False,ai_agent,,1.481,12:00-14:00,11 days since last order vs 17-day cycle; 10% of usual SKUs out of stock,
+R058,Friends Kirana Store,Odia,D006,False,human_rep: Bhubaneswar tele-sales team (Odia),,1.401,15:00-17:00,10 days since last order vs 15-day cycle,
+R021,Friends General Store,Hindi,D003,False,ai_agent,,1.398,10:00-12:00,8 days since last order vs 15-day cycle,
+R046,Balaji Stores,Gujarati,D005,False,ai_agent,,1.231,17:00-19:00,9 days since last order vs 17-day cycle; 20% of usual SKUs out of stock,
+R026,Mohammed General Store,Gujarati,D003,False,ai_agent,,1.227,15:00-17:00,11 days since last order vs 18-day cycle,
+R089,Sai Kirana Store,Marathi,D009,False,ai_agent,Christmas,1.158,17:00-19:00,8 days since last order vs 18-day cycle; 10% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),
+R003,Friends Provisions,Hindi,D001,False,ai_agent,,1.145,15:00-17:00,7 days since last order vs 12-day cycle,
+R098,Anand Daily Needs,Odia,D010,False,human_rep: Bhubaneswar tele-sales team (Odia),,1.13,10:00-12:00,8 days since last order vs 15-day cycle,
+R093,Om Provisions,Telugu,D010,False,ai_agent,,1.129,15:00-17:00,8 days since last order vs 17-day cycle,
+R081,Om Daily Needs,Hindi,D009,False,ai_agent,,1.085,12:00-14:00,8 days since last order vs 17-day cycle,
+R002,Modern Kirana Store,Hindi,D001,False,ai_agent,,1.014,17:00-19:00,16 days since last order vs 27-day cycle,
+R041,Ganesh Provision Store,Hindi,D005,False,ai_agent,,1.004,12:00-14:00,7 days since last order vs 16-day cycle; 30% of usual SKUs out of stock,
+R049,Sri Lakshmi Kirana Store,Marathi,D005,False,ai_agent,Christmas,0.872,12:00-14:00,7 days since last order vs 17-day cycle; 20% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),
+R063,Mahalaxmi Mart,Hindi,D007,False,ai_agent,,0.833,17:00-19:00,7 days since last order vs 18-day cycle,
+R073,City Traders,Telugu,D008,False,ai_agent,,0.811,12:00-14:00,12 days since last order vs 24-day cycle,
+R099,Modern Daily Needs,Hindi,D010,False,ai_agent,,0.764,12:00-14:00,13 days since last order vs 28-day cycle,
+R079,Om Provision Store,Hindi,D008,False,ai_agent,,0.669,15:00-17:00,10 days since last order vs 26-day cycle; 10% of usual SKUs out of stock,
+R068,Sharma Kirana Store,Marathi,D007,False,ai_agent,Christmas,0.66,12:00-14:00,9 days since last order vs 25-day cycle; Christmas in 27 days (call from 50% of cycle),
+R022,National Stores,Hindi,D003,False,ai_agent,,0.642,12:00-14:00,16 days since last order vs 31-day cycle,
+R044,National Provisions,Hindi,D005,False,ai_agent,,0.637,12:00-14:00,9 days since last order vs 26-day cycle,
+R088,National Provisions,Marathi,D009,False,ai_agent,Christmas,0.606,17:00-19:00,9 days since last order vs 25-day cycle; 10% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),
+R077,Krishna Agency,Bengali,D008,False,ai_agent,Christmas,0.578,15:00-17:00,11 days since last order vs 32-day cycle; Christmas in 27 days (call from 50% of cycle),
+R006,Balaji Traders,Gujarati,D001,False,ai_agent,,0.559,17:00-19:00,10 days since last order vs 25-day cycle; 10% of usual SKUs out of stock,
+R010,Patel Provisions,Tamil,D001,False,ai_agent,Christmas,0.551,15:00-17:00,10 days since last order vs 24-day cycle; Christmas in 27 days (call from 50% of cycle),
+R090,Sri Lakshmi Mart,Tamil,D009,False,ai_agent,Christmas,0.547,17:00-19:00,8 days since last order vs 22-day cycle; 10% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),
+R059,Sharma Agency,Hindi,D006,False,ai_agent,,0.546,17:00-19:00,7 days since last order vs 23-day cycle; 10% of usual SKUs out of stock,
+R023,Patel Agency,Hindi,D003,False,ai_agent,,0.527,12:00-14:00,8 days since last order vs 25-day cycle,
+R052,New Bharat Mart,Tamil,D006,False,ai_agent,Christmas,0.506,12:00-14:00,11 days since last order vs 27-day cycle; Christmas in 27 days (call from 50% of cycle),
+R020,National Agency,Assamese,D002,False,human_rep: Guwahati tele-sales team (Assamese),Christmas,0.504,10:00-12:00,10 days since last order vs 31-day cycle; 20% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),
+R018,Sri Lakshmi Agency,Odia,D002,False,human_rep: Bhubaneswar tele-sales team (Odia),,0.498,12:00-14:00,8 days since last order vs 22-day cycle; 30% of usual SKUs out of stock,
+R053,City Traders,Telugu,D006,False,ai_agent,,0.488,17:00-19:00,8 days since last order vs 26-day cycle; 10% of usual SKUs out of stock,
+R086,Sri Lakshmi Provisions,Gujarati,D009,False,ai_agent,,0.479,12:00-14:00,10 days since last order vs 32-day cycle; 10% of usual SKUs out of stock,
+R085,New Bharat Provisions,Gujarati,D009,False,ai_agent,,0.471,17:00-19:00,11 days since last order vs 29-day cycle; 10% of usual SKUs out of stock,
+R016,Sri Lakshmi Provision Store,Malayalam,D002,False,ai_agent,Christmas,0.468,17:00-19:00,8 days since last order vs 23-day cycle; 20% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),
+R012,Gupta Stores,Tamil,D002,False,ai_agent,Christmas,0.439,17:00-19:00,8 days since last order vs 28-day cycle; 10% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),
+R070,Om Provisions,Tamil,D007,False,ai_agent,Christmas,0.396,15:00-17:00,8 days since last order vs 30-day cycle; 10% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),
+R045,Sri Lakshmi Provision Store,Gujarati,D005,False,ai_agent,,0.391,17:00-19:00,8 days since last order vs 29-day cycle; 10% of usual SKUs out of stock,
+R015,Ganesh Daily Needs,Kannada,D002,False,ai_agent,Christmas,0.389,10:00-12:00,10 days since last order vs 32-day cycle; 20% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),
+R076,Anand Mart,Malayalam,D008,False,ai_agent,Christmas,0.387,10:00-12:00,10 days since last order vs 33-day cycle; Christmas in 27 days (call from 50% of cycle),
+R071,A1 Super Store,Tamil,D008,False,ai_agent,Christmas,0.383,12:00-14:00,8 days since last order vs 26-day cycle; 10% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),
+R007,Ganesh Kirana Store,Hindi,D001,False,ai_agent,Christmas,0.369,10:00-12:00,7 days since last order vs 27-day cycle; Christmas in 27 days (call from 50% of cycle),
+R056,Ganesh Agency,Malayalam,D006,False,ai_agent,Christmas,0.368,10:00-12:00,7 days since last order vs 26-day cycle; 10% of usual SKUs out of stock; Christmas in 27 days (call from 50% of cycle),
+R054,City Stores,Telugu,D006,False,ai_agent,,0.351,12:00-14:00,7 days since last order vs 32-day cycle,
+R001,Sharma Traders,Hindi,D001,False,,,0,15:00-17:00,do-not-call flag,
+R025,Ganesh Daily Needs,Gujarati,D003,False,,,0,12:00-14:00,do-not-call flag,
+R082,Patel Super Store,Hindi,D009,False,,,0,17:00-19:00,do-not-call flag,
